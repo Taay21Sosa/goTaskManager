@@ -1,0 +1,17 @@
+
+.env
+node_modules
+
+# Complied Object Files, Static and Dynamic libs (Shared Objects)
+*.o
+*.a
+*.so
+
+# Folders
+_obj
+_test
+vendors/
+
+# Compiled binary files
+*.exe
+*.out
